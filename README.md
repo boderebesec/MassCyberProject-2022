@@ -2,7 +2,7 @@
 
 A lightweight PHP-based Cybersecurity Education & Awareness website created in 2022. The site uses plain PHP includes for layout (`header.php` / `footer.php`), Bootstrap 4, custom CSS in `assets/css/style.css`, and static content pages.
 
-## Resume snippet (copy-ready)
+## Resume snippet
 
 Massachusetts Technology Collaborative
 MassCyberCenter’s Cybersecurity Mentorship Program
