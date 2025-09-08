@@ -1,3 +1,10 @@
+/* Logo styles */
+.site-logo {
+	height: 40px;
+	width: auto;
+	margin-right: 10px;
+	vertical-align: middle;
+}
 @font-face {
   font-family: r-slab-bold;
   src: url(../fonts/RobotoSlab-Bold.ttf);

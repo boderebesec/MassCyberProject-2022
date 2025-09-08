@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-labelledby="logoTitle">
+  <title id="logoTitle">Cybersecurity</title>
+  <rect width="300" height="80" rx="8" fill="#0b3b5a"/>
+  <g transform="translate(18,12)">
+    <rect x="4" y="10" width="36" height="36" rx="6" fill="#fff"/>
+    <rect x="12" y="18" width="20" height="20" rx="3" fill="#0b3b5a"/>
+    <path d="M18 6v6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="70" y="48" font-family="Verdana,Helvetica,sans-serif" font-size="28" fill="#fff">CYBER</text>
+</svg>
